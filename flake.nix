@@ -209,9 +209,9 @@
                 cores = 4;
                 memorySize = 4096;
                 # Fresh blank disks on every boot:
-                #   /dev/vdb = filesystem under test
-                #   /dev/vdc = output target for recovered files
-                # (/dev/vda is the VM's own root disk)
+                # /dev/vda = VM's own root disk
+                # /dev/vdb = filesystem under test
+                # /dev/vdc = output target for recovered files
                 emptyDiskImages = [
                   1024
                   2048
