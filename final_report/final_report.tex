@@ -195,6 +195,8 @@ For each condition, exact recovery was computed as
 $}
 \end{equation}
 The logs also separate exact hits for documents, photographs, and binary blobs. Preparation and PhotoRec processing times were retained as secondary performance measurements. The original project plan proposed repeated trials and pixel-level comparison of partially damaged images; however, the preliminary sweep reported here contains one run per condition and therefore focuses on exact hash recovery. Pixel-level partial-recovery analysis remains available for later repeated testing.
+
+The Nix flake provides a reproducible proof of concept testbed locked via \texttt{flake.lock} to \texttt{nixpkgs} revision \texttt{4975466d3247}. All five filesystems were formated with \texttt{mkfs} commands (\texttt{mkfs.ntfs -F -Q} for NTFS) and mounted using native Linux kernel drivers except NTFS (userspace FUSE \texttt{ntfs-3g}), with \texttt{bcachefs unlock} releasing device locks on unmount.
 \section{Preliminary Results and Analysis}
 
 \subsection{Preliminary Recovery Results}
